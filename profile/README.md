@@ -1,9 +1,12 @@
 # UNL Aerospace eXperimental Payloads team
 The University of Nebraska-Lincoln High Altitude eXperimental Payloads (AXP) student team specializes in conducting important science in space and the upper atmosphere. The team takes on a new project every year, building on the accumulated knowledge and experience. Our team has made significant contributions to the scientific community in Nebraska as well as national scale. Past projects include Big Red Satellite; the first cube satellite developed in Nebraska and launched into space. This project was done in partnership with the National Renewable Energy Laboratory (NREL). The purpose of the mission was to test the efficiency and lifetime of perovskite solar panels in space for aerospace applications. As a successor to this mission, our team created a scientific high altitude balloon payload through NASA’s High Altitude Student Platform continuing research on the longevity of perovskite solar cells.
 
+# Web Apps
+[AXP Sensor Picker](https://unl-aerospace-experimental-payloads.github.io/sensor-registry-site/) - Find specs and datasheets for electronic components useful for HAB and RockSat missions.
+
 # Projects
 ## 2027 Quartz Crystal Microbalance on NASA RockSat
-<img height="400" alt="rocksat" src="https://github.com/user-attachments/assets/a313c40e-50c9-494c-a4e3-c0de90ef208f" />
+<img height="400" alt="rocksat" src="https://github.com/user-attachments/assets/a313c40e-50c9-494c-a4e3-c0de90ef208f" />  
 The team has ambitions to deploy a new cube satellite called NEUROX Sat which will the degradation of RRAM devices (Neuromorphic Computers) in the atomic oxygen rich environment of low earth orbit. A crucial step in this mission is to develop an in-situ measurement device for quantifying atomic oxygen flux. This is the purpose of this year's RockSat payload. The team is developing its own quartz crystal microbalance (QCM) that fits in the form factor of a cube sat and is resistant to the extreme temperature changes of space flight.
 
 ## 2026 Broadband Dielectric Spectroscopy on NASA RockSat
